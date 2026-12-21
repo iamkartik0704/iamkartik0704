@@ -41,11 +41,11 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=c" height="60" alt="c logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
+  <!-- <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  /> -->
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/html5/E34F26" height="60" alt="html5 logo"  />
+  <!-- <img src="https://cdn.simpleicons.org/html5/E34F26" height="60" alt="html5 logo"  /> -->
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/css/1572B6" height="60" alt="css logo"  />
+  <!-- <img src="https://cdn.simpleicons.org/css/1572B6" height="60" alt="css logo"  /> -->
 </div>
 
 ###
