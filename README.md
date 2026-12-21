@@ -72,18 +72,18 @@
 </div>
 
 ###
-
+<!-- 
 <div data-importer="stats" align="center">
   <img src="https://raw.githubusercontent.com/iamkartik0704/iamkartik0704/trophy-output/streak.svg?v=2" height="150" alt="streak graph"  />
   <img src="https://raw.githubusercontent.com/iamkartik0704/iamkartik0704/trophy-output/trophy.svg?v=2" height="150" alt="trophy graph"  />
-</div>
+</div> -->
 
 ###
-
+<!-- 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamkartik0704/iamkartik0704/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamkartik0704/iamkartik0704/pacman-output/pacman-contribution-graph.svg?game=pacman">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/iamkartik0704/iamkartik0704/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+</picture> -->
 
 ###
