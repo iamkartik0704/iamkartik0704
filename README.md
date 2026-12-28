@@ -1,10 +1,11 @@
 <h1 align="center">Kartik Chawla</h1>
-<p align="center">Undergrad at IIT Patna focused on developer tools and backend engineering.</p>
+<p align="center">
+  B.Tech student at IIT Patna building developer tools, backend software, and DevOps workflows. I enjoy working on language design, AI integrations, and shipping real campus systems.
+</p>
 
-- Building **[Comπle](https://github.com/iamkartik0704/compile)**, an AI-native desktop IDE in Go (Wails) and React
-- Built **[customlang](https://github.com/iamkartik0704/customlang)**, a zero-dependency scripting language and interpreter in TypeScript
-- Working mostly with Go, TypeScript, C++, Docker, and Linux
-
+- Building **[Comπle](https://github.com/iamkartik0704/compile)**, an AI-native desktop and web IDE in Go (Wails), React, and Docker
+- Contributing to open source and maintaining campus web infrastructure at IIT Patna
+- Working mostly with Go, TypeScript, C++, Docker, Linux, and CI/CD (GitHub Actions, Jenkins)
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="60" alt="nodejs logo"  />
