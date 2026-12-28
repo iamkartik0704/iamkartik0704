@@ -1,5 +1,9 @@
-<h1 data-importer="text" align="center">Et voilà! I'm KARTIK CHAWLA</h1>
-<h3 align="center">I am an undergraduate student at IIT Patna with a strong focus on software engineering. I specialize in building complex systems, ranging from AI-native desktop IDEs and custom scripting languages to scalable MERN-stack backends. Whether developing official web portals for campus organizations or competing in algorithmic programming contests, I enjoy tackling challenging engineering problems from the ground up. </h3>
+<h1 align="center">Kartik Chawla</h1>
+<p align="center">Undergrad at IIT Patna focused on developer tools and backend engineering.</p>
+
+- Building **[Comπle](https://github.com/iamkartik0704/compile)**, an AI-native desktop IDE in Go (Wails) and React
+- Built **[customlang](https://github.com/iamkartik0704/customlang)**, a zero-dependency scripting language and interpreter in TypeScript
+- Working mostly with Go, TypeScript, C++, Docker, and Linux
 
 
 <div data-importer="techs" align="center">
